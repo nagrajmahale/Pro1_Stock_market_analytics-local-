@@ -1,0 +1,4 @@
+symbol,company_name,sector,industry,country,is_active,loaded_at,updated_at
+AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",United States,1,2026-12-11 10:00:00,2026-12-11 10:00:00
+MSFT,Microsoft Corporation,Information Technology,Systems Software,United States,1,2026-12-11 10:00:00,2026-12-11 10:00:00
+JPM,JPMorgan Chase & Co.,Financials,Banks,United States,1,2026-12-11 10:00:00,2026-12-11 10:00:00

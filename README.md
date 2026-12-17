@@ -1,6 +1,6 @@
 ## Pro1_Stock_market_analytics-local
 
-Folder Hierarchy
+# Hierarchy
 │
 ├── data/
 │   └── sample/
@@ -11,18 +11,19 @@ Folder Hierarchy
 │       ├── fact_stock_price_daily.csv
 │       └── fact_financials.csv
 │
-├
+│
 └── sql/
-    ├── ddl/
-    │   ├── 01_create_schema_and_tables.sql         
-    │   ├── 02_create_trigger.sql      
-    ├── procedures/
-         ├── sp_fact_stock_price_daily.sql                    └── sp_build_fact_financials.sql   
-    ├── checks/
-    │   └── data_quality_checks.sql
-    └── analytics/
-        └── kpi_queries.sql             
-
+│   ├── ddl/
+│   │   ├── 01_create_schema_and_tables.sql         
+│   │   ├── 02_create_trigger.sql      
+│   ├── procedures/
+│   │    ├── sp_fact_stock_price_daily.sql
+│   │    └── sp_build_fact_financials.sql
+│   ├── checks/
+│   │   └── data_quality_checks.sql
+│   └── analytics/
+│        └── kpi_queries.sql             
+│
 ├── src/
 │   ├── config.py
 │   ├── db.py
@@ -36,10 +37,6 @@ Folder Hierarchy
 ├── .env.example
 ├── requirements.txt
 └── README.md
-
-
-
-
 
 
 
